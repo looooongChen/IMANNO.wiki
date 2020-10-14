@@ -8,7 +8,7 @@ IMMANO is written in python.
 
 # Working mode
 
-IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. Details to [Structure of the Annotation File](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
+IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. Details to [Structure of the Annotation File](https://github.com/looooongChen/IMANNO/wiki/Annotation-File-(.hdf5)-Structure)
 
 You can use IMANNO in _**file mode**_ or _**project mode**_, which manage the annotations differently. Current working modes is displayed at the GUI bottem left corner.
 
@@ -40,4 +40,4 @@ The right click menu is also activated in the "project mode" in the file list ar
 
 # Other topics
 * export annotations as other formats
-* [Annotation File (.hdf5) Structure](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
+* [Annotation File (.hdf5) Structure](https://github.com/looooongChen/IMANNO/wiki/Annotation-File-(.hdf5)-Structure)
