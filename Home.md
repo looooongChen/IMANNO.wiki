@@ -16,7 +16,8 @@ We recommend using [anaconda](https://www.anaconda.com/) to setup the enironment
 
 `conda env create -f env.yml`
 
-If you are windows user, you can also download the directly runable package form the [release page](). The package actually contains the IMANNO code and a portable distribution [winPython](https://github.com/winpython/winpython) with required packages installed. 
+## directly runable package
+If you are windows user, you can also download the directly runable package form the [release page](https://github.com/looooongChen/IMANNO/releases/tag/imanno_win64). The package actually contains the IMANNO code and a portable python distribution [winPython](https://github.com/winpython/winpython) with required packages installed. 
 
 # Working mode
 
