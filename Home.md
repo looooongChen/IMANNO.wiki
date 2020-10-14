@@ -14,7 +14,7 @@ You can use IMANNO in _**file mode**_ or _**project mode**_, which manage the an
 
 The "file mode" will save the annotation file alongside the image file with the same name (different file extension). When opening an image, it also searches the annotation file in this way. While in the "project mode" annotations of all imported images will be managed centrally, saved under the subfolder _**/annotations/**_ of the project folder. 
 
-### open images in the "file mode":
+## open images in the "file mode":
 IMANNO lists image items in the _**file list area**_ on the left side of the GUI. Double click of a certain item will open the image and load corresponding annotations (if exsiting). You can select images through the following two options: 
   
 _**menu -> File -> Open File:**_ selected images will be displayed in the file list area, if a sinlge file is selected, it will be opened automatically  
@@ -22,7 +22,7 @@ _**menu -> File -> Open Directory:**_ all images in the selected directory (incl
 
 Worth mentioning again, in the "file mode", annotations will be saved and loaded in the same folder as the image file.
 
-### open images in the "project mode":
+## open images in the "project mode":
 
 The "project mode" will only be activated if a project file **_.improj_** is opened. To create/open a project, use: _**menu -> File -> New/Open Project**_. 
 
@@ -33,11 +33,12 @@ The right click menu is also activated in the "project mode" in the file list ar
 * _**Rename:**_ rename a folder
 * _**Import:**_ shortcut of "menu -> File -> Open Directory"
 * _**Delete:**_ remove an image or folder
-* _**Search:**_ search missing images, details to [Changed Image Locations]
+* _**Search:**_ search missing images, details to [Changed Image Locations](https://github.com/looooongChen/IMANNO/wiki/Changed-Image-Locations)
 
-, . If a folder is selected, images will be imported into that folder, otherwise, into the top level. _**Import**_  
+If a folder is selected, images will be imported into that folder, otherwise, into the top level hierarchy. Currently, nested folders are not supported.  
 
 
 # Other topics
 * export annotations as other formats
 * [Annotation File (.hdf5) Structure](https://github.com/looooongChen/IMANNO/wiki/Annotation-File-(.hdf5)-Structure)
+* [Changed Image Locations](https://github.com/looooongChen/IMANNO/wiki/Changed-Image-Locations)
