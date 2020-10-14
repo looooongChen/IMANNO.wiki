@@ -39,6 +39,6 @@ If a folder is selected, images will be imported into that folder, otherwise, in
 
 
 # Other topics
-* export annotations as other formats
+* [Export Annotations as Other Formats](Export Annotations as Other Formats)
 * [Annotation File (.hdf5) Structure](https://github.com/looooongChen/IMANNO/wiki/Annotation-File-(.hdf5)-Structure)
 * [Changed Image Locations](https://github.com/looooongChen/IMANNO/wiki/Changed-Image-Locations)
