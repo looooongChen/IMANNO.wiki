@@ -8,7 +8,7 @@ IMMANO is written in python.
 
 # Working mode
 
-IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. Details about [structure of the annotation file](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
+IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. Details to [Structure of the Annotation File](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
 
 You can use IMANNO in _**file mode**_ or _**project mode**_, which manage the annotations differently. Current working modes is displayed at the GUI bottem left corner.
 
@@ -28,9 +28,16 @@ The "project mode" will only be activated if a project file **_.improj_** is ope
 
 After a project is opened, you can use the same options as in the "file mode" to selecte images. But selected images will be imported to the project and saved. Next time you open the project, the imported images will be automatically listed.
 
-The right click menu is also activated in the "project mode" in the file list area.  
+The right click menu is also activated in the "project mode" in the file list area. A few commands are available here:  
+* _**New folder:**_ create a folder, which helps to better organize large image sets
+* _**Rename:**_ rename a folder
+* _**Import:**_ shortcut of "menu -> File -> Open Directory"
+* _**Delete:**_ remove an image or folder
+* _**Search:**_ search missing images, details to [Changed Image Locations]
+
+, . If a folder is selected, images will be imported into that folder, otherwise, into the top level. _**Import**_  
 
 
 # Other topics
 * export annotations as other formats
-* [annotation file (.hdf5) structure](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
+* [Annotation File (.hdf5) Structure](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
