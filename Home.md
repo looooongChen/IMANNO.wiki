@@ -8,9 +8,14 @@ IMMANO is written in python.
 
 # Working mode
 
-You can use IMANNO in _**file mode**_ or _**project mode**_. The file mode will process each image separately, while in the project mode annotations of all imported images will be managed centrally. The project mode will only be activated if a project file **_.improj_** is opened. To create/open a project, use: _**menu -> File -> New/Open Project**_. 
+IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. 
 
-The annotation of each image will be saved as a separate .hdf5 file. In the file mode, the annotation file will be saved alongside the image file with the same name (different file extension).   
+You can use IMANNO in _**file mode**_ or _**project mode**_, which manage the annotations differently. 
+
+The file mode will save the annotation file alongside the image file with the same name (different file extension). When opening an image, it also searches the annotation file in this way. While in the project mode annotations of all imported images will be managed centrally, saved under the subfolder _**/annotations/**_ of the project folder. 
+
+The project mode will only be activated if a project file **_.improj_** is opened. To create/open a project, use: _**menu -> File -> New/Open Project**_. 
+
 
 Open images:
 * File mode: annotations will be saved alongside the image file with the same name
