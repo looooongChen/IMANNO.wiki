@@ -5,12 +5,14 @@ With IMMANO, _**contours**_, _**bounding boxes**_, _**ellipses**_, _**dots**_ an
 # Installation:
 IMMANO is written in python. You can setup your open python environment and run the `main.py` to start the main GUI.  
 
-### dependency:
+## dependency:
 * python = 3.x
 * opencv = 3.x/4.x
 * pyqt = 5.x
 * h5py
 * scikit-image
+
+We recommend using (anaconda)[https://www.anaconda.com/] to setup the enironment. You can use the .yml file fro
 
 
 # Working mode
