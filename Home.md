@@ -50,6 +50,7 @@ The right click menu is also activated in the "project mode" in the file list ar
 
 If a folder is selected, images will be imported into that folder, otherwise, into the top level hierarchy. Currently, nested folders are not supported.  
 
+# Make Annotations
 
 # Other topics
 * [Export Annotations as Other Formats](https://github.com/looooongChen/IMANNO/wiki/Export-Annotations-as-Other-Formats)
