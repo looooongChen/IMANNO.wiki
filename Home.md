@@ -8,7 +8,7 @@ IMMANO is written in python.
 
 # Working mode
 
-IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. 
+IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. Refer to 
 
 You can use IMANNO in _**file mode**_ or _**project mode**_, which manage the annotations differently. 
 
