@@ -12,8 +12,11 @@ IMMANO is written in python. You can setup your open python environment and run 
 * h5py
 * scikit-image
 
-We recommend using (anaconda)[https://www.anaconda.com/] to setup the enironment. You can use the .yml file fro
+We recommend using [anaconda](https://www.anaconda.com/) to setup the enironment. You can use the env.yml file from the code repository to setup a conda environment conveniently:   
 
+`conda env create -f env.yml`
+
+If you are windows user, you can also download the directly runable package form the [release page](). The package actually contains the IMANNO code and a portable distribution [winPython](https://github.com/winpython/winpython) with required packages installed. 
 
 # Working mode
 
