@@ -8,19 +8,29 @@ IMMANO is written in python.
 
 # Working mode
 
-IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. Details about 
+IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. Details about [structure of the annotation file](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
 
-You can use IMANNO in _**file mode**_ or _**project mode**_, which manage the annotations differently. 
+You can use IMANNO in _**file mode**_ or _**project mode**_, which manage the annotations differently. Current working modes is displayed at the GUI bottem left corner.
 
-The file mode will save the annotation file alongside the image file with the same name (different file extension). When opening an image, it also searches the annotation file in this way. While in the project mode annotations of all imported images will be managed centrally, saved under the subfolder _**/annotations/**_ of the project folder. 
+The "file mode" will save the annotation file alongside the image file with the same name (different file extension). When opening an image, it also searches the annotation file in this way. While in the "project mode" annotations of all imported images will be managed centrally, saved under the subfolder _**/annotations/**_ of the project folder. 
 
-The project mode will only be activated if a project file **_.improj_** is opened. To create/open a project, use: _**menu -> File -> New/Open Project**_. 
+### open images in the "file mode":
+IMANNO lists image items in the _**file list area**_ on the left side of the GUI. Double click of a certain item will open the image and load corresponding annotations (if exsiting). You can select images through the following two options: 
+  
+_**menu -> File -> Open File:**_ selected images will be displayed in the file list area, if a sinlge file is selected, it will be opened automatically  
+_**menu -> File -> Open Directory:**_ all images in the selected directory (including subdirectories) will be displayed in the file list area 
 
+Worth mentioning again, in the "file mode", annotations will be saved and loaded in the same folder as the image file.
 
-Open images:
-* File mode: annotations will be saved alongside the image file with the same name
-* Project mode: 
+### open images in the "project mode":
+
+The "project mode" will only be activated if a project file **_.improj_** is opened. To create/open a project, use: _**menu -> File -> New/Open Project**_. 
+
+After a project is opened, you can use the same options as in the "file mode" to selecte images. But selected images will be imported to the project and saved. Next time you open the project, the imported images will be automatically listed.
+
+The right click menu is also activated in the "project mode" in the file list area.  
+
 
 # Other topics
 * export annotations as other formats
-* [aaaa](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
+* [annotation file (.hdf5) structure](https://github.com/looooongChen/IMANNO/wiki/annotation-file-(.hdf5)-structure)
