@@ -2,7 +2,7 @@ IMANNO (IMage ANNotation Toolkit) is a graphica image annotation software, devel
   
 With IMMANO, _**contours**_, _**bounding boxes**_, _**ellipses**_, _**dots**_ and _**lines**_ could be made and labeled, serving as the training ground truth for learning based detection and segmentation algorithms. 
 
-# Installation:
+# Installation
 IMMANO is written in python. You can setup your open python environment and run the `main.py` to start the main GUI.  
 
 ## dependency:
@@ -16,10 +16,10 @@ We recommend using [anaconda](https://www.anaconda.com/) to setup the enironment
 
 `conda env create -f env.yml`
 
-## directly runable package
+## directly runable package:
 If you are windows user, you can also download the directly runable package form the [release page](https://github.com/looooongChen/IMANNO/releases/tag/imanno_win64). The package actually contains the IMANNO code and a portable python distribution [winPython](https://github.com/winpython/winpython) with required packages installed. 
 
-# Working mode
+# Working Mode
 
 IMANNO saves annotations as _**.hdf5**_ files, one annotation file for each image. Details to [Structure of the Annotation File](https://github.com/looooongChen/IMANNO/wiki/Annotation-File-(.hdf5)-Structure)
 
